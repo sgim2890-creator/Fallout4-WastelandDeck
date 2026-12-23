@@ -1,0 +1,10 @@
+Wasteland Deck public beta notice · v0.4.1-beta
+sgim2890-creator · https://github.com/sgim2890-creator/Fallout4-WastelandDeck
+
+This is an unofficial Fallout 4 fan mod made by an individual. It is not an official product of Bethesda Game Studios, Bethesda Softworks, Microsoft or other rights holders. They do not support or endorse it. Fallout, related marks and original game assets belong to their respective owners.
+
+This public beta may have unexpected bugs or conflict with other mods and mod lists. Compatibility with every setup is not guaranteed. Game updates may affect compatibility. Future mod versions may be incompatible with existing settings or saves.
+
+Back up your saves and matching .f4se files before installing. A separate test profile is recommended. Install and use the mod at your discretion and risk. There is no warranty against crashes, save corruption or data loss. Liability is limited only to the extent permitted by applicable law. Your mandatory legal rights remain intact.
+
+The creator led planning, system design, project direction and in-game testing. AI coding tools assisted extensively with coding, implementation, debugging and technical review. Some errors may have gone undetected. Not every behavior of this release has been tested in game. Bug reports and suggestions are welcome.

@@ -1,0 +1,1611 @@
+{
+  "modName": "WastelandDeck",
+  "displayName": "Wasteland Deck",
+  "minMcmVersion": 2,
+  "pluginRequirements": [],
+  "content": [],
+  "pages": [
+    {
+      "pageDisplayName": "일반 설정",
+      "content": [
+        {
+          "id": "bEnabled:General",
+          "text": "전체 기능 활성화",
+          "type": "switcher",
+          "help": "전체 기능 활성화",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "iKey:General",
+          "text": "관리창 단축키",
+          "type": "dropdown",
+          "help": "관리창 단축키",
+          "valueOptions": {
+            "sourceType": "ModSettingInt",
+            "options": [
+              "기존 INI (기본 K)",
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "K",
+              "L",
+              "M",
+              "N",
+              "O",
+              "P",
+              "Q",
+              "R",
+              "S",
+              "T",
+              "U",
+              "V",
+              "W",
+              "X",
+              "Y",
+              "Z",
+              "F1",
+              "F2",
+              "F3",
+              "F4",
+              "F5",
+              "F6",
+              "F7",
+              "F8",
+              "F9",
+              "F10",
+              "F11",
+              "F12"
+            ]
+          }
+        },
+        {
+          "id": "bNotify:General",
+          "text": "카드 발동 알림",
+          "type": "switcher",
+          "help": "카드 발동 알림",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "iScale:General",
+          "text": "화면 크기 (%)",
+          "type": "slider",
+          "help": "화면 크기 (%)",
+          "valueOptions": {
+            "sourceType": "ModSettingInt",
+            "min": 50,
+            "max": 100,
+            "step": 1
+          }
+        },
+        {
+          "id": "iOpacity:General",
+          "text": "불투명도 (%)",
+          "type": "slider",
+          "help": "불투명도 (%)",
+          "valueOptions": {
+            "sourceType": "ModSettingInt",
+            "min": 40,
+            "max": 100,
+            "step": 1
+          }
+        },
+        {
+          "id": "bCombat:General",
+          "text": "전투 중 카드 교체 허용",
+          "type": "switcher",
+          "help": "전투 중 카드 교체 허용",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        }
+      ]
+    },
+    {
+      "pageDisplayName": "밸런스",
+      "content": [
+        {
+          "id": "iSlow:General",
+          "text": "시간 여행자 감속 (%)",
+          "type": "slider",
+          "help": "시간 여행자 감속 (%)",
+          "valueOptions": {
+            "sourceType": "ModSettingInt",
+            "min": 1,
+            "max": 90,
+            "step": 1
+          }
+        },
+        {
+          "id": "iDrain:General",
+          "text": "초당 AP 소모 (%)",
+          "type": "slider",
+          "help": "초당 AP 소모 (%)",
+          "valueOptions": {
+            "sourceType": "ModSettingInt",
+            "min": 1,
+            "max": 35,
+            "step": 1
+          }
+        },
+        {
+          "id": "iBlood:General",
+          "text": "불사신 처치 회복 (%)",
+          "type": "slider",
+          "help": "불사신 처치 회복 (%)",
+          "valueOptions": {
+            "sourceType": "ModSettingInt",
+            "min": 1,
+            "max": 50,
+            "step": 1
+          }
+        },
+        {
+          "id": "iRisk:General",
+          "text": "광전사 추가 피해 (%)",
+          "type": "slider",
+          "help": "광전사 추가 피해 (%)",
+          "valueOptions": {
+            "sourceType": "ModSettingInt",
+            "min": 1,
+            "max": 100,
+            "step": 1
+          }
+        },
+        {
+          "id": "iLast:General",
+          "text": "마지막 한 발 배율",
+          "type": "slider",
+          "help": "마지막 한 발 배율",
+          "valueOptions": {
+            "sourceType": "ModSettingInt",
+            "min": 1,
+            "max": 10,
+            "step": 1
+          }
+        },
+        {
+          "id": "iCool:General",
+          "text": "신규 특수 카드 대기시간 (%)",
+          "type": "slider",
+          "help": "신규 특수 카드 대기시간 (%)",
+          "valueOptions": {
+            "sourceType": "ModSettingInt",
+            "min": 25,
+            "max": 200,
+            "step": 1
+          }
+        }
+      ]
+    },
+    {
+      "pageDisplayName": "카드 성장",
+      "content": [
+        {
+          "id": "bGrowth:General",
+          "text": "레벨업 보상 활성화",
+          "type": "switcher",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "help": "끄면 추가 레벨 보상과 선택을 중지합니다. 기존 기록은 유지됩니다."
+        },
+        {
+          "id": "bFree:General",
+          "text": "전체 카드 자유 사용",
+          "type": "switcher",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "help": "획득 기록은 별도로 보관합니다. 종료 시 미획득 카드는 장착 해제됩니다."
+        },
+        {
+          "id": "iPer:General",
+          "text": "레벨당 획득 기회",
+          "type": "slider",
+          "valueOptions": {
+            "sourceType": "ModSettingInt",
+            "min": 1,
+            "max": 10,
+            "step": 1
+          },
+          "help": "레벨당 획득 기회 · 기본값 1"
+        },
+        {
+          "id": "iWidth:General",
+          "text": "후보 카드 수",
+          "type": "slider",
+          "valueOptions": {
+            "sourceType": "ModSettingInt",
+            "min": 3,
+            "max": 5,
+            "step": 1
+          },
+          "help": "다음 추첨부터 적용합니다. 저장된 후보는 유지됩니다."
+        },
+        {
+          "id": "iChance:General",
+          "text": "특수 후보 확률 (%)",
+          "type": "slider",
+          "valueOptions": {
+            "sourceType": "ModSettingInt",
+            "min": 0,
+            "max": 100,
+            "step": 1
+          },
+          "help": "각 후보마다 판정합니다. 한 종류가 소진되면 나머지에서 뽑습니다."
+        },
+        {
+          "id": "iInitial:General",
+          "text": "최초 지급 카드 수",
+          "type": "slider",
+          "valueOptions": {
+            "sourceType": "ModSettingInt",
+            "min": 0,
+            "max": 20,
+            "step": 1
+          },
+          "help": "첫 적용 시 직접 선택할 수 있는 카드 수입니다."
+        },
+        {
+          "id": "bRetro:General",
+          "text": "기존 레벨 소급 지급",
+          "type": "switcher",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "help": "최초 적용 시 레벨 1 이후 상승분을 지급하고 기존 장착 카드를 차감합니다."
+        },
+        {
+          "id": "bRoll:General",
+          "text": "후보 재추첨 허용",
+          "type": "switcher",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "help": "후보 재추첨 허용 · 기본값 0"
+        },
+        {
+          "id": "iRoll:General",
+          "text": "기회당 재추첨 횟수",
+          "type": "slider",
+          "valueOptions": {
+            "sourceType": "ModSettingInt",
+            "min": 0,
+            "max": 20,
+            "step": 1
+          },
+          "help": "기회당 재추첨 횟수 · 기본값 1"
+        },
+        {
+          "id": "bAuto:General",
+          "text": "안전할 때 선택창 자동 표시",
+          "type": "switcher",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "help": "안전할 때 선택창 자동 표시 · 기본값 1"
+        }
+      ]
+    },
+    {
+      "pageDisplayName": "슬롯 및 배율",
+      "content": [
+        {
+          "id": "iSlot0:General",
+          "text": "전투 장착 칸",
+          "type": "slider",
+          "valueOptions": {
+            "sourceType": "ModSettingInt",
+            "min": 0,
+            "max": 3,
+            "step": 1
+          },
+          "help": "한도를 줄이면 초과 슬롯이 비워집니다. 획득 기록은 유지됩니다."
+        },
+        {
+          "id": "iSlot1:General",
+          "text": "생존 장착 칸",
+          "type": "slider",
+          "valueOptions": {
+            "sourceType": "ModSettingInt",
+            "min": 0,
+            "max": 2,
+            "step": 1
+          },
+          "help": "한도를 줄이면 초과 슬롯이 비워집니다. 획득 기록은 유지됩니다."
+        },
+        {
+          "id": "iSlot2:General",
+          "text": "보조 장착 칸",
+          "type": "slider",
+          "valueOptions": {
+            "sourceType": "ModSettingInt",
+            "min": 0,
+            "max": 2,
+            "step": 1
+          },
+          "help": "한도를 줄이면 초과 슬롯이 비워집니다. 획득 기록은 유지됩니다."
+        },
+        {
+          "id": "iSlot3:General",
+          "text": "특수 장착 칸",
+          "type": "slider",
+          "valueOptions": {
+            "sourceType": "ModSettingInt",
+            "min": 0,
+            "max": 1,
+            "step": 1
+          },
+          "help": "한도를 줄이면 초과 슬롯이 비워집니다. 획득 기록은 유지됩니다."
+        },
+        {
+          "id": "iPower:General",
+          "text": "주요 효과 강도 (%)",
+          "type": "slider",
+          "valueOptions": {
+            "sourceType": "ModSettingInt",
+            "min": 25,
+            "max": 200,
+            "step": 1
+          },
+          "help": "기본 100%. 발동 조건, 고정 비용, 안전 상한은 유지됩니다."
+        },
+        {
+          "id": "iDelay:General",
+          "text": "전체 쿨타임 (%)",
+          "type": "slider",
+          "valueOptions": {
+            "sourceType": "ModSettingInt",
+            "min": 25,
+            "max": 200,
+            "step": 1
+          },
+          "help": "기본 100%. 발동 조건, 고정 비용, 안전 상한은 유지됩니다."
+        },
+        {
+          "id": "iTime:General",
+          "text": "효과 지속시간 (%)",
+          "type": "slider",
+          "valueOptions": {
+            "sourceType": "ModSettingInt",
+            "min": 25,
+            "max": 200,
+            "step": 1
+          },
+          "help": "기본 100%. 발동 조건, 고정 비용, 안전 상한은 유지됩니다."
+        }
+      ]
+    },
+    {
+      "pageDisplayName": "화면 및 알림",
+      "content": [
+        {
+          "id": "iFont:General",
+          "text": "본문 글자 크기 (%)",
+          "type": "slider",
+          "valueOptions": {
+            "sourceType": "ModSettingInt",
+            "min": 85,
+            "max": 115,
+            "step": 1
+          },
+          "help": "본문 글자 크기 (%) · 기본값 100"
+        },
+        {
+          "id": "iPosition:General",
+          "text": "알림 위치",
+          "type": "dropdown",
+          "valueOptions": {
+            "sourceType": "ModSettingInt",
+            "options": [
+              "오른쪽 위",
+              "왼쪽 위",
+              "가운데 위",
+              "가운데 아래"
+            ]
+          },
+          "help": "알림 위치 · 기본값 0"
+        },
+        {
+          "id": "iSeconds:General",
+          "text": "알림 표시 시간 (초)",
+          "type": "slider",
+          "valueOptions": {
+            "sourceType": "ModSettingInt",
+            "min": 1,
+            "max": 10,
+            "step": 1
+          },
+          "help": "알림 표시 시간 (초) · 기본값 2"
+        },
+        {
+          "id": "bMotion:General",
+          "text": "선택 연출 및 알림 애니메이션",
+          "type": "switcher",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "help": "선택 연출 및 알림 애니메이션 · 기본값 1"
+        }
+      ]
+    },
+    {
+      "pageDisplayName": "캐릭터 관리",
+      "content": [
+        {
+          "id": "iGrant:General",
+          "text": "추가할 획득 기회",
+          "type": "slider",
+          "valueOptions": {
+            "sourceType": "ModSettingInt",
+            "min": 1,
+            "max": 120,
+            "step": 1
+          },
+          "help": "추가할 획득 기회 · 기본값 1"
+        },
+        {
+          "id": "bDoUnlock:General",
+          "text": "전체 영구 해금 요청",
+          "type": "switcher",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "help": "스위치를 전환한 후 게임으로 돌아가 확인하세요. 다시 요청하려면 반대로 전환하세요."
+        },
+        {
+          "id": "bDoAdd:General",
+          "text": "기회 추가 요청",
+          "type": "switcher",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "help": "스위치를 전환한 후 게임으로 돌아가 확인하세요. 다시 요청하려면 반대로 전환하세요."
+        },
+        {
+          "id": "bDoReset:General",
+          "text": "획득 진행도 초기화 요청",
+          "type": "switcher",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "help": "스위치를 전환한 후 게임으로 돌아가 확인하세요. 다시 요청하려면 반대로 전환하세요."
+        },
+        {
+          "id": "bDoStrip:General",
+          "text": "모든 카드 해제 요청",
+          "type": "switcher",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "help": "스위치를 전환한 후 게임으로 돌아가 확인하세요. 다시 요청하려면 반대로 전환하세요."
+        },
+        {
+          "id": "bDoFactory:General",
+          "text": "설정 기본값 복원 요청",
+          "type": "switcher",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "help": "스위치를 전환한 후 게임으로 돌아가 확인하세요. 다시 요청하려면 반대로 전환하세요."
+        }
+      ]
+    },
+    {
+      "pageDisplayName": "전투",
+      "content": [
+        {
+          "id": "bCard1:Cards",
+          "text": "001  숨을 참아라!",
+          "type": "switcher",
+          "help": "001  숨을 참아라!",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard2:Cards",
+          "text": "002  마지막 한 발",
+          "type": "switcher",
+          "help": "002  마지막 한 발",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard3:Cards",
+          "text": "003  총알이 아까워",
+          "type": "switcher",
+          "help": "003  총알이 아까워",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard4:Cards",
+          "text": "004  전술 재장전",
+          "type": "switcher",
+          "help": "004  전술 재장전",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard5:Cards",
+          "text": "005  참호 돌격",
+          "type": "switcher",
+          "help": "005  참호 돌격",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard6:Cards",
+          "text": "006  아드레날린",
+          "type": "switcher",
+          "help": "006  아드레날린",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard7:Cards",
+          "text": "007  피의 축제",
+          "type": "switcher",
+          "help": "007  피의 축제",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard21:Cards",
+          "text": "021  도장깨기",
+          "type": "switcher",
+          "help": "021  도장깨기",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard22:Cards",
+          "text": "022  치과보험",
+          "type": "switcher",
+          "help": "022  치과보험",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard23:Cards",
+          "text": "023  산탄연금",
+          "type": "switcher",
+          "help": "023  산탄연금",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard24:Cards",
+          "text": "024  콩알세례",
+          "type": "switcher",
+          "help": "024  콩알세례",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard25:Cards",
+          "text": "025  외과과실",
+          "type": "switcher",
+          "help": "025  외과과실",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard26:Cards",
+          "text": "026  탄피서핑",
+          "type": "switcher",
+          "help": "026  탄피서핑",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard27:Cards",
+          "text": "027  무료체험",
+          "type": "switcher",
+          "help": "027  무료체험",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard28:Cards",
+          "text": "028  선납세금",
+          "type": "switcher",
+          "help": "028  선납세금",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard29:Cards",
+          "text": "029  주먹도장",
+          "type": "switcher",
+          "help": "029  주먹도장",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard30:Cards",
+          "text": "030  조준세",
+          "type": "switcher",
+          "help": "030  조준세",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard31:Cards",
+          "text": "031  허리디스크",
+          "type": "switcher",
+          "help": "031  허리디스크",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard32:Cards",
+          "text": "032  매의퇴근",
+          "type": "switcher",
+          "help": "032  매의퇴근",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard33:Cards",
+          "text": "033  악성민원",
+          "type": "switcher",
+          "help": "033  악성민원",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard34:Cards",
+          "text": "034  두번째부고",
+          "type": "switcher",
+          "help": "034  두번째부고",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard35:Cards",
+          "text": "035  납품기한",
+          "type": "switcher",
+          "help": "035  납품기한",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard36:Cards",
+          "text": "036  총검면접",
+          "type": "switcher",
+          "help": "036  총검면접",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard37:Cards",
+          "text": "037  불량배터리",
+          "type": "switcher",
+          "help": "037  불량배터리",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard38:Cards",
+          "text": "038  철거허가",
+          "type": "switcher",
+          "help": "038  철거허가",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard39:Cards",
+          "text": "039  해고통지",
+          "type": "switcher",
+          "help": "039  해고통지",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard40:Cards",
+          "text": "040  면허갱신",
+          "type": "switcher",
+          "help": "040  면허갱신",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard41:Cards",
+          "text": "041  심호흡",
+          "type": "switcher",
+          "help": "041  심호흡",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard42:Cards",
+          "text": "042  묻지마",
+          "type": "switcher",
+          "help": "042  묻지마",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard43:Cards",
+          "text": "043  총알택시",
+          "type": "switcher",
+          "help": "043  총알택시",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard44:Cards",
+          "text": "044  파업종료",
+          "type": "switcher",
+          "help": "044  파업종료",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard45:Cards",
+          "text": "045  퇴직금",
+          "type": "switcher",
+          "help": "045  퇴직금",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard46:Cards",
+          "text": "046  복사기",
+          "type": "switcher",
+          "help": "046  복사기",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard47:Cards",
+          "text": "047  결투신청",
+          "type": "switcher",
+          "help": "047  결투신청",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard48:Cards",
+          "text": "048  살인예고",
+          "type": "switcher",
+          "help": "048  살인예고",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        }
+      ]
+    },
+    {
+      "pageDisplayName": "생존",
+      "content": [
+        {
+          "id": "bCard8:Cards",
+          "text": "008  두 번째 심장",
+          "type": "switcher",
+          "help": "008  두 번째 심장",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard9:Cards",
+          "text": "009  식사 시간",
+          "type": "switcher",
+          "help": "009  식사 시간",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard10:Cards",
+          "text": "010  아직 안 죽었어!",
+          "type": "switcher",
+          "help": "010  아직 안 죽었어!",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard11:Cards",
+          "text": "011  살고 싶어!",
+          "type": "switcher",
+          "help": "011  살고 싶어!",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard12:Cards",
+          "text": "012  생존 본능",
+          "type": "switcher",
+          "help": "012  생존 본능",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard49:Cards",
+          "text": "049  보험사기",
+          "type": "switcher",
+          "help": "049  보험사기",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard50:Cards",
+          "text": "050  단체할인",
+          "type": "switcher",
+          "help": "050  단체할인",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard51:Cards",
+          "text": "051  임종면담",
+          "type": "switcher",
+          "help": "051  임종면담",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard52:Cards",
+          "text": "052  병가신청",
+          "type": "switcher",
+          "help": "052  병가신청",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard53:Cards",
+          "text": "053  비상계단",
+          "type": "switcher",
+          "help": "053  비상계단",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard54:Cards",
+          "text": "054  방사능찜질",
+          "type": "switcher",
+          "help": "054  방사능찜질",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard55:Cards",
+          "text": "055  철인삼종",
+          "type": "switcher",
+          "help": "055  철인삼종",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard56:Cards",
+          "text": "056  야근수당",
+          "type": "switcher",
+          "help": "056  야근수당",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard57:Cards",
+          "text": "057  주삿바늘",
+          "type": "switcher",
+          "help": "057  주삿바늘",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard58:Cards",
+          "text": "058  재활센터",
+          "type": "switcher",
+          "help": "058  재활센터",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard59:Cards",
+          "text": "059  장기기증",
+          "type": "switcher",
+          "help": "059  장기기증",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard60:Cards",
+          "text": "060  생명줄",
+          "type": "switcher",
+          "help": "060  생명줄",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard61:Cards",
+          "text": "061  눈먼총알",
+          "type": "switcher",
+          "help": "061  눈먼총알",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard62:Cards",
+          "text": "062  빈손우대",
+          "type": "switcher",
+          "help": "062  빈손우대",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard63:Cards",
+          "text": "063  위험수당",
+          "type": "switcher",
+          "help": "063  위험수당",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard64:Cards",
+          "text": "064  불법주차",
+          "type": "switcher",
+          "help": "064  불법주차",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard65:Cards",
+          "text": "065  납차폐",
+          "type": "switcher",
+          "help": "065  납차폐",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard66:Cards",
+          "text": "066  퇴원수속",
+          "type": "switcher",
+          "help": "066  퇴원수속",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard67:Cards",
+          "text": "067  유언취소",
+          "type": "switcher",
+          "help": "067  유언취소",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard68:Cards",
+          "text": "068  비상식량",
+          "type": "switcher",
+          "help": "068  비상식량",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        }
+      ]
+    },
+    {
+      "pageDisplayName": "보조",
+      "content": [
+        {
+          "id": "bCard13:Cards",
+          "text": "013  죽음의 세금",
+          "type": "switcher",
+          "help": "013  죽음의 세금",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard14:Cards",
+          "text": "014  고물상",
+          "type": "switcher",
+          "help": "014  고물상",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard15:Cards",
+          "text": "015  행운의 탄약",
+          "type": "switcher",
+          "help": "015  행운의 탄약",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard16:Cards",
+          "text": "016  황무지 배달부",
+          "type": "switcher",
+          "help": "016  황무지 배달부",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard17:Cards",
+          "text": "017  야전 의무병",
+          "type": "switcher",
+          "help": "017  야전 의무병",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard69:Cards",
+          "text": "069  중고나라",
+          "type": "switcher",
+          "help": "069  중고나라",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard70:Cards",
+          "text": "070  로봇연금",
+          "type": "switcher",
+          "help": "070  로봇연금",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard71:Cards",
+          "text": "071  철물점",
+          "type": "switcher",
+          "help": "071  철물점",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard72:Cards",
+          "text": "072  장례공제",
+          "type": "switcher",
+          "help": "072  장례공제",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard73:Cards",
+          "text": "073  우표수집",
+          "type": "switcher",
+          "help": "073  우표수집",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard74:Cards",
+          "text": "074  자판기",
+          "type": "switcher",
+          "help": "074  자판기",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard75:Cards",
+          "text": "075  밀수업자",
+          "type": "switcher",
+          "help": "075  밀수업자",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard76:Cards",
+          "text": "076  약값청구",
+          "type": "switcher",
+          "help": "076  약값청구",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard77:Cards",
+          "text": "077  세관신고",
+          "type": "switcher",
+          "help": "077  세관신고",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard78:Cards",
+          "text": "078  배달완료",
+          "type": "switcher",
+          "help": "078  배달완료",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard79:Cards",
+          "text": "079  관광안내",
+          "type": "switcher",
+          "help": "079  관광안내",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard80:Cards",
+          "text": "080  청소당번",
+          "type": "switcher",
+          "help": "080  청소당번",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard81:Cards",
+          "text": "081  야전정비",
+          "type": "switcher",
+          "help": "081  야전정비",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard82:Cards",
+          "text": "082  후불교통",
+          "type": "switcher",
+          "help": "082  후불교통",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard83:Cards",
+          "text": "083  잔돈교환",
+          "type": "switcher",
+          "help": "083  잔돈교환",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard84:Cards",
+          "text": "084  고철수집",
+          "type": "switcher",
+          "help": "084  고철수집",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard85:Cards",
+          "text": "085  회수명령",
+          "type": "switcher",
+          "help": "085  회수명령",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard86:Cards",
+          "text": "086  전쟁채권",
+          "type": "switcher",
+          "help": "086  전쟁채권",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard87:Cards",
+          "text": "087  영업재개",
+          "type": "switcher",
+          "help": "087  영업재개",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard88:Cards",
+          "text": "088  응급배송",
+          "type": "switcher",
+          "help": "088  응급배송",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        }
+      ]
+    },
+    {
+      "pageDisplayName": "특수",
+      "content": [
+        {
+          "id": "bCard18:Cards",
+          "text": "018  시간 여행자",
+          "type": "switcher",
+          "help": "018  시간 여행자",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard19:Cards",
+          "text": "019  불사신",
+          "type": "switcher",
+          "help": "019  불사신",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard20:Cards",
+          "text": "020  광전사",
+          "type": "switcher",
+          "help": "020  광전사",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard89:Cards",
+          "text": "089  사채업자",
+          "type": "switcher",
+          "help": "089  사채업자",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard90:Cards",
+          "text": "090  흡혈면허",
+          "type": "switcher",
+          "help": "090  흡혈면허",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard91:Cards",
+          "text": "091  유리대포",
+          "type": "switcher",
+          "help": "091  유리대포",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard92:Cards",
+          "text": "092  고정포대",
+          "type": "switcher",
+          "help": "092  고정포대",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard93:Cards",
+          "text": "093  황금손가락",
+          "type": "switcher",
+          "help": "093  황금손가락",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard94:Cards",
+          "text": "094  방사능신도",
+          "type": "switcher",
+          "help": "094  방사능신도",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard95:Cards",
+          "text": "095  의료과실",
+          "type": "switcher",
+          "help": "095  의료과실",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard96:Cards",
+          "text": "096  캔따개",
+          "type": "switcher",
+          "help": "096  캔따개",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard97:Cards",
+          "text": "097  파산신청",
+          "type": "switcher",
+          "help": "097  파산신청",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard98:Cards",
+          "text": "098  탄약성애자",
+          "type": "switcher",
+          "help": "098  탄약성애자",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard99:Cards",
+          "text": "099  산재왕",
+          "type": "switcher",
+          "help": "099  산재왕",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard100:Cards",
+          "text": "100  결근의달인",
+          "type": "switcher",
+          "help": "100  결근의달인",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        }
+      ]
+    },
+    {
+      "pageDisplayName": "신규 특수",
+      "content": [
+        {
+          "id": "bCard101:Cards",
+          "text": "101  빚 독촉",
+          "type": "switcher",
+          "help": "101  빚 독촉",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard102:Cards",
+          "text": "102  임종 보험",
+          "type": "switcher",
+          "help": "102  임종 보험",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard103:Cards",
+          "text": "103  기름칠한 주먹",
+          "type": "switcher",
+          "help": "103  기름칠한 주먹",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard104:Cards",
+          "text": "104  세 발의 유언",
+          "type": "switcher",
+          "help": "104  세 발의 유언",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard105:Cards",
+          "text": "105  응급 징집",
+          "type": "switcher",
+          "help": "105  응급 징집",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard106:Cards",
+          "text": "106  황무지 택배",
+          "type": "switcher",
+          "help": "106  황무지 택배",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard107:Cards",
+          "text": "107  무이자 대출",
+          "type": "switcher",
+          "help": "107  무이자 대출",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard108:Cards",
+          "text": "108  상호 확증",
+          "type": "switcher",
+          "help": "108  상호 확증",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard109:Cards",
+          "text": "109  대량 해고",
+          "type": "switcher",
+          "help": "109  대량 해고",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard110:Cards",
+          "text": "110  빛나는 환전소",
+          "type": "switcher",
+          "help": "110  빛나는 환전소",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard111:Cards",
+          "text": "111  총기 반납일",
+          "type": "switcher",
+          "help": "111  총기 반납일",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard112:Cards",
+          "text": "112  영수증 조작",
+          "type": "switcher",
+          "help": "112  영수증 조작",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard113:Cards",
+          "text": "113  심야 경매",
+          "type": "switcher",
+          "help": "113  심야 경매",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard114:Cards",
+          "text": "114  반품 불가",
+          "type": "switcher",
+          "help": "114  반품 불가",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard115:Cards",
+          "text": "115  폐차 보상",
+          "type": "switcher",
+          "help": "115  폐차 보상",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard116:Cards",
+          "text": "116  노동 쟁의",
+          "type": "switcher",
+          "help": "116  노동 쟁의",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard117:Cards",
+          "text": "117  쌍방 과실",
+          "type": "switcher",
+          "help": "117  쌍방 과실",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard118:Cards",
+          "text": "118  도주 본능",
+          "type": "switcher",
+          "help": "118  도주 본능",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard119:Cards",
+          "text": "119  무료 환승",
+          "type": "switcher",
+          "help": "119  무료 환승",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCard120:Cards",
+          "text": "120  최후의 배당",
+          "type": "switcher",
+          "help": "120  최후의 배당",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        }
+      ]
+    }
+  ]
+}
